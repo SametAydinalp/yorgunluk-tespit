@@ -1,0 +1,15 @@
+# TensorFlow ve Keras 2 Standartları (Senin sistemin için)
+tensorflow-intel==2.15.0
+keras==2.15.0
+
+# Kritik NumPy Versiyonu (2.x sürümü TF 2.15 ile çalışmaz)
+numpy==1.26.4
+ml-dtypes==0.2.0
+
+# Görüntü İşleme ve Göz Tespiti
+opencv-contrib-python==4.9.0.80
+mediapipe==0.10.11
+
+# Yardımcı Kütüphaneler
+protobuf==3.20.3
+pyautogui
